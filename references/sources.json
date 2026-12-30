@@ -1,0 +1,38 @@
+[
+  {
+    "id": "R1",
+    "citation": "K. Banaszek and I. Devetak, Fidelity trade-off for finite ensembles of identically prepared qubits",
+    "url": "https://arxiv.org/abs/quant-ph/0104008",
+    "context": "Scores the fidelity of one reduced qubit. A joint return projection also tests all correlations."
+  },
+  {
+    "id": "R2",
+    "citation": "L. Mišta Jr. and J. Fiurášek, Optimal partial estimation of quantum states from several copies",
+    "url": "https://arxiv.org/abs/quant-ph/0606112",
+    "context": "Derives the estimation versus residual-qubit tradeoff. The entire block is retained here."
+  },
+  {
+    "id": "R3",
+    "citation": "E. H. Lieb and J. P. Solovej, coherent-state majorization",
+    "url": "https://arxiv.org/abs/1506.07633",
+    "context": "Provides coherent-state extremality and the symmetric amplification framework."
+  },
+  {
+    "id": "R4",
+    "citation": "L. D. Abreu, Isospectral majorization and isoperimetric inequalities for coherent states on the Bloch sphere",
+    "url": "https://arxiv.org/abs/2608.12248",
+    "context": "The isospectral ordering is inherited. We include the needed squared-symbol proof and use the same ordering to optimize a second operational score under a rank constraint."
+  },
+  {
+    "id": "R5",
+    "citation": "C.-C. Ye et al., Quantum limits on retaining nonlinear flow states and measuring energy transfer",
+    "url": "https://arxiv.org/abs/2612.38611",
+    "context": "Studies tangent response at a reference flow. The present question uses uniform qubit directions and a global return projection."
+  },
+  {
+    "id": "R6",
+    "citation": "Quantum Tomography Disturbance",
+    "url": "https://github.com/GoGoKo699/Quantum-Tomography-Disturbance/blob/b6c55f3825d89e6b838c9dfd148f2e82d1ec666f/science/model.md",
+    "context": "Charges cumulative disturbance from sequential single-copy measurements. Here a collective instrument can repair its output."
+  }
+]
