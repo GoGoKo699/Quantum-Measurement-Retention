@@ -6,6 +6,10 @@ The best joint guarantee follows from the leading eigenvector of a matrix as sma
 
 [Science](science/README.md) · [Model and result](science/model.md) · [Proof](science/result.md) · [Study guide](learning/README.md)
 
+## [Decoding without the direction report](science/direction-retention.md)
+
+An optimal report to an auditor still permits a persistent fidelity advantage for a coherent decoder at sufficiently small fixed c with ⌊c√n⌋ carriers. The [joint analysis](science/direction-retention.md) connects this model with [Spin-Carrier-Compression](https://github.com/GoGoKo699/Spin-Carrier-Compression).
+
 ## How the result works
 
 The instrument selects a direction and filters in order of the number of spins pointing against it. The filter keeps at most D amplitudes. Its shape sets the balance between a precise classical report and coherent recovery. With no reporting constraint, the leading loss is about 1.446 divided by D when D grows much more slowly than the sample size.
