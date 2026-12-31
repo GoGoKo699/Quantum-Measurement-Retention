@@ -10,6 +10,8 @@ The instrument selects a direction and filters in order of the number of spins p
 2. [Why the sorting step works](result.md#why-the-sorting-step-works)
 3. [Realizing the bound](result.md#realizing-the-bound)
 4. [The price of finite memory](result.md#the-price-of-finite-memory)
+5. [Choosing whether to return the sample](late-choice.md) — Apply the whole-block
+   bound when the encoder must also support a never-false comparison.
 
 The output test projects the entire block onto the original product state. The receiver has a shared laboratory frame, unrestricted classical memory and no prior entanglement.
 

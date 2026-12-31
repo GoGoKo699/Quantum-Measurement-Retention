@@ -6,6 +6,7 @@ The best joint guarantee follows from the leading eigenvector of a matrix as sma
 
 - For the physical setup, resource constraints and exact guarantee, read science/model.md before quoting a bound.
 - For the argument and construction, read science/result.md. The route through its main steps is in science/README.md.
+- For the late choice between whole-block return and a never-false comparison, read [the decoder argument](science/late-choice.md). This question allows a free classical record and removes the constraint on the direction estimate.
 - For the immediate interpretation, begin with README.md. The instrument selects a direction and filters in order of the number of spins pointing against it. The filter keeps at most D amplitudes. Its shape sets the balance between a precise classical report and coherent recovery. With no reporting constraint, the leading loss is about 1.446 divided by D when D grows much more slowly than the sample size.
 - For background and the line of reasoning, follow learning/README.md and learning/milestones.md.
 - For inherited ingredients and distinct claims, use references/README.md.
