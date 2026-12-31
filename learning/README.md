@@ -14,4 +14,18 @@ The book's root fidelity is squared for the pure-target scores used here. Its Kr
 
 Start the [30 milestones](milestones.md) with these ideas in hand. The first ten establish the physical and mathematical inputs. The rest follow the proof and its limits. Each row uses the preceding milestone unless a more specific prerequisite is listed.
 
+## Keeping track of the decoder
+
+Read the Kraus completeness condition in Watrous §2.2.2 alongside the measurement
+effects in §2.3.1. For two copies let the normalized encoder effect have eigenvalues
+4/5, 1/5, 0 in the symmetric basis from §7.1.1. A decoder can embed the first two
+levels coherently or measure which level survived and prepare it. In the second
+case both conditional effects have largest eigenvalue one after normalization.
+Their weighted average still has largest eigenvalue 4/5.
+
+Use the uniform rotations of §7.2.1 to turn these branch calculations into actual
+protocols. The [calculation](../verification/check_late_choice.py) gives global
+return fidelities 4/5 and 14/25. Explain why the comparison apparatus cannot
+condition on an outcome of the return decoder in this [late-choice experiment](../science/late-choice.md).
+
 [Physical model](../science/model.md) · [Full proof](../science/result.md) · [Overview](../README.md)

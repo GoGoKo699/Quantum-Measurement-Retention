@@ -44,6 +44,13 @@ Read in order. Each target identifies the step that makes the next question poss
 | M29 | Can high oscillations evade the bound? | Smooth with a resolvent and restore a nearby zero boundary with negligible norm loss. | M28 | [The price of finite memory](../science/result.md#the-price-of-finite-memory) |
 | M30 | What controls the leading loss? | Combine the two bounds and explain the small-memory regime of the Bessel constant. | M24, M28, M29 | [The price of finite memory](../science/result.md#the-price-of-finite-memory) |
 
+## Applying M19 and M20 after a late choice
+
+In the [two-use experiment](../science/late-choice.md), calculate how the largest
+eigenvalue changes on average when a decoder's Kraus outcomes are resolved.
+Use the [worked example](README.md#keeping-track-of-the-decoder) to decide
+which direction of the inequality can rule out high fidelity.
+
 ## Applying the final milestone to [decoding without the direction report](../science/direction-retention.md)
 
 Use John Watrous, [*The Theory of Quantum Information*, chapter 7](https://cs.uwaterloo.ca/~watrous/TQI/TQI.7.pdf) (Cambridge, 2018) for unitary averaging and the symmetric subspace. Explain why a rank-one report effect constrains the encoder but still leaves a quantum decoding problem. Compare your calculation with the [finite check](../verification/check_direction_retention.py).
